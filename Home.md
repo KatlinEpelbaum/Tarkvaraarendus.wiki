@@ -1,45 +1,58 @@
-1.The features
+# Project Features and Database Schema
 
-User authentication
-- Sign up/ log in
-- Password management
-- Sesssion management (keeping them logged in or out)
-- Profile management 
- Changing their name
- Changing their email
- Changing their profile picture
-- Settings system
+## 1. Features
 
-Features
-- Music library
-- Music playback
-- Search feature
-- Listen Along (Listen with someone else at the same time)
+### User Authentication
+- **Sign Up / Log In:** Allows users to create accounts and access the system.
+- **Password Management:** Users can reset or change their passwords.
+- **Session Management:** Keeps users logged in or out based on their activity.
+- **Profile Management:** Users can update their name, email, and profile picture.
+- **Settings System:** Manage user-specific settings and preferences.
 
-Music 
-- Audio Streaming
-- Playback Controls
-- Queue Management
+### Music Features
+- **Music Library:** A comprehensive collection of available music.
+- **Music Playback:** Ability to play, pause, and control music playback.
+- **Search Feature:** Find songs, albums, or artists quickly.
 
-Playlist
-- Playlist Management
-- Recommendations
+### Music Playback
+- **Audio Streaming:** Stream audio content from the server.
+- **Playback Controls:** Play, pause, skip, and adjust volume.
+- **Queue Management:** Manage the list of songs to be played.
 
-Social feature
-- Following 
-- Liking
-- Sharing music
+### Playlist Management
+- **Playlist Management:** Create, edit, and delete playlists.
+- **Recommendations:** Suggest playlists and songs based on user preferences.
 
+### Social Features
+- **Following:** Users can follow other users to see their activity and playlists.
+- **Liking:** Users can like songs and playlists.
+- **Sharing Music:** Share songs or playlists with others.
 
-2. Music Management System
+## 2. Music Management System
 
-Database
-- Songs table (Stores details like title, artist album etc)
-- Albums Table (Details about albums and songs)
-- Playlist Table (Stores user-created playlists)
+### Database Schema
 
+#### Songs Table
+Stores details about individual songs including:
+- **Title**
+- **Artist**
+- **Album**
+- **Duration**
+- **Genre**
 
+#### Albums Table
+Contains information about albums and their associated songs:
+- **Album Title**
+- **Artist**
+- **Release Date**
+- **Songs** (Foreign Key linking to Songs Table)
 
-4.
+#### Playlist Table
+Stores user-created playlists:
+- **Playlist Name**
+- **User ID** (Foreign Key linking to Users Table)
+- **Songs** (Foreign Key linking to Songs Table)
 
+## 4. System Architecture
 
+*Provide an overview of how the system components interact with each other, including diagrams if applicable.*
