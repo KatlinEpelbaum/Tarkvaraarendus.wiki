@@ -17,6 +17,8 @@
 ### Limited Music Playback
 - **Playback Restrictions:** Users can listen to a limited number of songs or samples but cannot play full tracks or albums
 - **No Queue Management:** Users cannot create or manage a playback queue without logging in
+### Notifications
+- **No Notifications:** Logged-out users do not receive notifications, notifications are only available once a user logs into their account
 
 ## Logged-In State
 
