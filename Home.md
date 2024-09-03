@@ -1,18 +1,18 @@
-# Project Features and Database Schema
+# Spotify Features and Database Schema
 
 ## 1. Features
 
 ### User Authentication
-- **Sign Up / Log In:** Allows users to create accounts and access the system.
-- **Password Management:** Users can reset or change their passwords.
-- **Session Management:** Keeps users logged in or out based on their activity.
-- **Profile Management:** Users can update their name, email, and profile picture.
-- **Settings System:** Manage user-specific settings and preferences.
+- **Sign Up / Log In:** Let's users to create accounts and access the system
+- **Password Management:** Users can reset or change their passwords
+- **Session Management:** Keeps users logged in or out based on their activity
+- **Profile Management:** Users can update their name, email and profile picture
+- **Settings System:** Manage user-specific settings and preferences
 
 ### Music Features
-- **Music Library:** A comprehensive collection of available music.
-- **Music Playback:** Ability to play, pause, and control music playback.
-- **Search Feature:** Find songs, albums, or artists quickly.
+- **Music Library:** A collection of available music
+- **Music Playback:** Ability to play, pause and control music playback
+- **Search Feature:** Find songs, albums or artists quickly
 
 ### Music Playback
 - **Audio Streaming:** Stream audio content from the server.
