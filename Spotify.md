@@ -1,4 +1,4 @@
-![Spotify](https://e3.365dm.com/23/07/1600x900/skynews-spotify-prices-rise_6229304.jpg?20230725035308)
+![Spotify](https://storage.googleapis.com/pr-newsroom-wp/1/2023/12/Generic-FTR-headers_V10-1920x733.jpg)
 
 # Spotify Features and User States
 
