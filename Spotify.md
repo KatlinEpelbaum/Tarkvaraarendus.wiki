@@ -69,7 +69,6 @@ When a user is logged into Spotify, they have access to the full range of featur
 
 ### Your Library
 - **Recents:** Shows your recently played albums, playlists, liked songs and artists
- 
 
 ### User Authentication Features
 - **Profile Management:** Users can view and edit their profile, including updating their name, email and profile picture
@@ -105,7 +104,3 @@ When a user is logged into Spotify, they have access to the full range of featur
 - **Subscription to Podcasts:** Users can subscribe to their favorite podcasts and receive updates on new episodes
 - **Episode Management:** Ability to create playlists with podcast episodes and manage their playback queue
 - **Search and Discover:** Advanced search functionality and recommendations for discovering new podcasts and episodes based on listening history and preferences
-
-
-
-
