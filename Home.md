@@ -17,12 +17,14 @@
 ### Limited Music Playback
 - **Playback Restrictions:** Users can listen to a limited number of songs or samples but cannot play full tracks or albums
 - **No Queue Management:** Users cannot create or manage a playback queue without logging in
+
 ### Notifications
 - **No Notifications:** Logged-out users do not receive notifications, notifications are only available once a user logs into their account
+
 ### Podcasts
-- **Podcast Previews:** Limited access to browse or preview podcast episodes.
-- **Podcast Search:** Basic search functionality to find some podcasts and episodes.
-- **Listening Restrictions:** Users can listen to limited or sample content from podcasts without full access.
+- **Podcast Previews:** Limited access to browse or preview podcast episodes
+- **Podcast Search:** Basic search functionality to find some podcasts and episodes
+- **Listening Restrictions:** Users can listen to limited or sample content from podcasts without full access
 
 ## Logged-In State
 
@@ -62,11 +64,12 @@ When a user is logged into Spotify, they have access to the full range of featur
 - **Social Notifications:** Alerts for new followers, likes and comments on shared content
 - **System Notifications:** Updates on subscription status, account activity and system messages
 - **Customizable Settings:** Users can customize which notifications they receive and how they are notified
+
 ### Podcasts
-- **Podcast Library:** Full access to a diverse range of podcasts across various genres.
-- **Podcast Playback:** Ability to play, pause, skip, and control podcast episodes.
-- **Subscription to Podcasts:** Users can subscribe to their favorite podcasts and receive updates on new episodes.
-- **Episode Management:** Ability to create playlists with podcast episodes and manage their playback queue.
-- **Search and Discover:** Advanced search functionality and recommendations for discovering new podcasts and episodes based on listening history and preferences.
+- **Podcast Library:** Full access to a diverse range of podcasts across various genres
+- **Podcast Playback:** Ability to play, pause, skip and control podcast episodes
+- **Subscription to Podcasts:** Users can subscribe to their favorite podcasts and receive updates on new episodes
+- **Episode Management:** Ability to create playlists with podcast episodes and manage their playback queue
+- **Search and Discover:** Advanced search functionality and recommendations for discovering new podcasts and episodes based on listening history and preferences
 
 
