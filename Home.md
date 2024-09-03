@@ -1,6 +1,27 @@
 
 # Spotify Features and User States
 
+## Subscription Models
+
+### Free Plan
+- **Features:** Basic access to Spotify’s music library with ads. Limited playback options and no offline listening.
+- **Ads:** Ads are played between songs and displayed as banners.
+
+### Premium Plan
+- **Features:** Ad-free experience, offline listening, unlimited skips, and enhanced audio quality.
+- **Subscription Cost:** Monthly fee.
+- **Family Plan:** Allows up to 6 family members to have their own Premium accounts at a discounted rate.
+- **Duo Plan:** Designed for two people living at the same address, offering the Premium experience for each user at a reduced cost.
+- **Student Plan:** Discounted Premium plan for eligible students, offering all Premium features at a lower monthly rate.
+- **Premium for Families:** Includes features like individual profiles for each family member and customized recommendations.
+
+### Premium Features
+- **Offline Listening:** Download music and podcasts for offline access.
+- **Enhanced Audio Quality:** Higher bit-rate audio for improved sound quality.
+- **Unlimited Skips:** Skip as many songs as desired without restrictions.
+- **Exclusive Content:** Access to exclusive content, early releases, and special features.
+
+
 ## Logged-Out State
 
 ### Landing Page
