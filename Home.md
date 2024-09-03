@@ -52,9 +52,10 @@ When a user is logged into Spotify, they have access to the full range of featur
 ### Ads and Promotions
 - **Ad-Free Experience (Premium Users):** Premium users will not see ads, better sound quality
 - **Ads for Free Users:** Free users will experience ads between songs and as banners
+
 ### Notifications
-- **Activity Notifications:** Users receive notifications about new music releases, playlists from followed users, and updates on their favorite artists.
-- **Social Notifications:** Alerts for new followers, likes, and comments on shared content.
-- **System Notifications:** Updates on subscription status, account activity, and system messages.
-- **Customizable Settings:** Users can customize which notifications they receive and how they are notified (e.g., push notifications, email).
+- **Activity Notifications:** Users receive notifications about new music releases, playlists from followed users and updates on their favorite artists
+- **Social Notifications:** Alerts for new followers, likes and comments on shared content
+- **System Notifications:** Updates on subscription status, account activity and system messages
+- **Customizable Settings:** Users can customize which notifications they receive and how they are notified
 
