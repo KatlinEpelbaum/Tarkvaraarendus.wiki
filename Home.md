@@ -1,5 +1,3 @@
-https://github.com/KatlinEpelbaum/Tarkvaraarendus/raw/main/Tarkvaraarendus/spotify.png
-
 # Spotify Features and User States
 
 ## Subscription Models
