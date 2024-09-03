@@ -1,4 +1,4 @@
-![Spotify](https://outsideinsight.com/wp-content/uploads/2018/11/spotify-Header.jpg)
+![Spotify](https://static-prod.adweek.com/wp-content/uploads/2024/04/spotify-unveils-live-experiences-2024.jpg)
 
 # Spotify Features and User States
 
