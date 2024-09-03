@@ -1,4 +1,3 @@
-![Spotify Logo](https://github.com/KatlinEpelbaum/Tarkvaraarendus/wiki/Tarkvaraarendus/spotify.png)
 
 # Spotify Features and User States
 
