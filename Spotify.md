@@ -56,6 +56,20 @@ When a user is logged into Spotify, they have access to the full range of featur
 - **Music Library Access:** Full access to the extensive music library
 - **Recently Played:** Quick access to recently played songs and albums
 - **Recommended Playlists:** Personalized playlist recommendations based on listening history and preferences
+- **Recommended Music:** Personalized song recommendations based on listening history and preferences
+- **Uniquely Yours:** Allows you to play songs you love on repeat and repeat rewind for your past favorites
+- **Popular Radio**
+- **Popular Artists**
+- **Popular Albums**
+- **Spotify Playlists**
+
+### Search
+- **Explore Your Genres:** Personalized gemres based on listening history
+- **Browse All:** Allows you to browse everything
+
+### Your Library
+- **Recents:** Shows your recently played albums, playlists, liked songs and artists
+ 
 
 ### User Authentication Features
 - **Profile Management:** Users can view and edit their profile, including updating their name, email and profile picture
@@ -64,7 +78,6 @@ When a user is logged into Spotify, they have access to the full range of featur
 
 ### Music Features
 - **Music Playback:** Full control over playback, including play, pause, skip and volume adjustments
-- **Queue Management:** Ability to create and manage a playlist queue
 - **Search Feature:** Comprehensive search functionality to find specific songs, albums or artists quickly
 
 ### Playlist Management
