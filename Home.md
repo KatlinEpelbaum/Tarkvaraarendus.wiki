@@ -56,7 +56,7 @@ When a user is logged into Spotify, they have access to the full range of featur
 - **Sharing Music:** Options to share songs or playlists with other users or on social media
 
 ### Ads and Promotions
-- **Ad-Free Experience (Premium Users):** Premium users will not see ads, better sound quality
+- **Ad-Free Experience (Premium Users):** Premium users will not see ads, better sound quality, download to listen offline, play songs in any order, listen with friends in real time, organize listening queue
 - **Ads for Free Users:** Free users will experience ads between songs and as banners
 
 ### Notifications
