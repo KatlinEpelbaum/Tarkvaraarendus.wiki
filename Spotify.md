@@ -11,7 +11,8 @@
 ### Premium Plan
 - **Features:** Ad-free experience, offline listening, unlimited skips, enhanced audio quality and listen with friends in real time
 - **Subscription Cost:** Monthly fee
-- **Family Plan:** Allows up to 6 family members to have their own Premium accounts at a discounted rate
+- **Individual:** Designed for one person
+- **Family Plan:** Allows up to six family members to have their own Premium accounts at a discounted rate
 - **Duo Plan:** Designed for two people, offering the Premium experience for each user at a reduced cost
 - **Student Plan:** Offering all Premium features at a lower monthly rate
 
