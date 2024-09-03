@@ -1,4 +1,4 @@
-
+![Description of image](spotify.png)
 
 # Spotify Features and User States
 
