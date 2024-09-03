@@ -62,4 +62,58 @@ Stores user-created playlists:
 - **Ads Management:** Ads are served to free users (audio, display)
 
 
+# Spotify Features and User States
 
+## Logged-Out State
+
+When a user is not logged into Spotify, they encounter the following experience:
+
+### Landing Page
+- **Welcome Message:** A brief introduction to Spotify’s features and benefits.
+- **Sign Up / Log In Prompts:** Buttons or links to create a new account or log into an existing one.
+- **Music Library Preview:** Limited access to browse a preview of the music library.
+- **Search Feature:** Limited search functionality to explore some songs, albums, or artists without full access.
+- **Highlighted Premium Features:** Information about the advantages of premium subscription, including ad-free listening and offline downloads.
+
+### Ads and Promotions
+- **Promotional Content:** Displayed promotions and advertisements to encourage users to sign up or upgrade.
+- **Ad Experience:** Ads may be shown periodically or as banners on the landing page, promoting the premium features or external partners.
+
+### Limited Music Playback
+- **Playback Restrictions:** Users can listen to a limited number of songs or samples but cannot play full tracks or albums.
+- **No Queue Management:** Users cannot create or manage a playback queue without logging in.
+
+## Logged-In State
+
+When a user is logged into Spotify, they have access to the full range of features:
+
+### Home Screen
+- **Personalized Welcome:** Customized greeting based on user profile.
+- **Music Library Access:** Full access to the extensive music library.
+- **Recently Played:** Quick access to recently played songs and albums.
+- **Recommended Playlists:** Personalized playlist recommendations based on listening history and preferences.
+
+### User Authentication Features
+- **Profile Management:** Users can view and edit their profile, including updating their name, email, and profile picture.
+- **Session Management:** Options to manage current session settings, including logging out or switching accounts.
+- **Settings System:** Access to user-specific settings and preferences, including privacy settings and account management.
+
+### Music Features
+- **Music Playback:** Full control over playback, including play, pause, skip, and volume adjustments.
+- **Queue Management:** Ability to create and manage a playlist queue.
+- **Search Feature:** Comprehensive search functionality to find specific songs, albums, or artists quickly.
+
+### Playlist Management
+- **Create/Edit Playlists:** Users can create, edit, and delete their playlists.
+- **Playlist Recommendations:** Suggestions for playlists based on user preferences and listening habits.
+
+### Social Features
+- **Following:** Ability to follow other users and see their activity, including their playlists and listening habits.
+- **Liking:** Users can like songs and playlists to personalize their recommendations.
+- **Sharing Music:** Options to share songs or playlists with other users or on social media.
+
+### Ads and Promotions
+- **Ad-Free Experience (Premium Users):** Premium users will not see ads and can enjoy uninterrupted playback.
+- **Ads for Free Users:** Free users will experience ads between songs and as banners, which are managed to ensure minimal disruption.
+
+By understanding these states, developers and designers can better tailor the user experience to meet different needs and preferences, ensuring that both logged-out and logged-in users have an engaging interaction with Spotify.
