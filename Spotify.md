@@ -104,3 +104,9 @@ When a user is logged into Spotify, they have access to the full range of featur
 - **Subscription to Podcasts:** Users can subscribe to their favorite podcasts and receive updates on new episodes
 - **Episode Management:** Ability to create playlists with podcast episodes and manage their playback queue
 - **Search and Discover:** Advanced search functionality and recommendations for discovering new podcasts and episodes based on listening history and preferences
+
+Kätlin - Kirjutas enamus kirja ja parandas vigu ja vaatas, et info klapiks.
+Remo - Tegeles stiiliga, kirjutas ja otsis palju infot spotify kohta.
+Jürgen - Tegi natukene.
+Kristofer - Otsis informatsiooni spotify kohta ja andis soovitusi mida võiks veel lisada.
+Kaspar - Otsis ka informatsiooni spotify kohta ja andis meile soovitusi.
