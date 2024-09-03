@@ -1,4 +1,4 @@
-![Spotify](https://cloudfront-us-east-1.images.arcpublishing.com/infobae/2OKRE2DDSVHV3OXTTRYTXR6Z6A.jpg)
+![Spotify](https://e3.365dm.com/23/07/1600x900/skynews-spotify-prices-rise_6229304.jpg?20230725035308)
 
 # Spotify Features and User States
 
